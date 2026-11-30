@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | White Water Rafting</title>
+    <meta name="description" content="Contact White Water Rafting for river trip reservations, general inquiries, website feedback, company contact details, location map, and guide team profiles.">
+    <meta name="author" content="Rogen Tonderai Bharani">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Contact Us | White Water Rafting">
+    <meta property="og:description" content="Get in touch with White Water Rafting for bookings, river expedition questions, and team support.">
+    <meta property="og:image" content="images/rafting-hero.jpg">
+    <meta property="og:type" content="website">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header (shared) -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-link" aria-label="White Water Rafting Home">
+                <img src="images/logo.png" alt="White Water Rafting Company Logo" class="site-logo" width="160" height="60">
+            </a>
+            <nav class="main-nav" aria-label="Main Navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="trips.html" class="nav-link">Trips</a>
+                <a href="contact.html" class="nav-link active" aria-current="page">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+        <!-- Company Information -->
+        <section class="contact-info-section" aria-labelledby="contact-heading">
+            <div class="contact-header">
+                <span class="section-badge">Get in Touch</span>
+                <h1 id="contact-heading">Contact White Water Rafting</h1>
+                <p class="contact-lead">
+                    Have questions about upcoming white‑water rafting trips, group bookings, or river conditions? Reach our outfitter office directly or send us a message below.
+                </p>
+            </div>
+            <div class="contact-details-grid">
+                <article class="contact-card">
+                    <h2>Company Name</h2>
+                    <p><strong>White Water Rafting</strong></p>
+                </article>
+                <article class="contact-card">
+                    <h2>Physical Address</h2>
+                    <address class="contact-address">
+                        <!-- TODO: replace with verified address -->
+                        142 Riverfront Canyon Road<br>
+                        Salmon River Outpost, ID 83467
+                    </address>
+                </article>
+                <article class="contact-card">
+                    <h2>Telephone</h2>
+                    <!-- TODO: replace with verified phone -->
+                    <p><a href="tel:+12085550194" class="contact-link">+1 (208) 555‑0194</a></p>
+                </article>
+                <article class="contact-card">
+                    <h2>Email Address</h2>
+                    <!-- TODO: replace with verified email -->
+                    <p><a href="mailto:info@whitewaterrafting-example.com" class="contact-link">info@whitewaterrafting-example.com</a></p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Map + Form -->
+        <section class="map-form-section" aria-label="Location Map and Contact Form" role="region" aria-roledescription="Contact map and form">
+            <div class="map-form-grid">
+                <!-- Map (left) -->
+                <div class="map-panel">
+                    <h2>Outfitter Location</h2>
+                    <p class="panel-note">Visit our launch headquarters or check river‑shuttle directions before your expedition.</p>
+                    <div class="map-frame-wrap">
+                        <!-- TODO: replace with actual Google Maps embed URL -->
+                        <iframe class="contact-map-iframe"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2817.642847952385!2d-113.8960!3d45.1768!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDEwJzM2LjUiTiAxMTPCsDUzJzQ1LjYiVw!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+                            title="Embedded Google Map showing White Water Rafting headquarters location"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            allowfullscreen></iframe>
+                    </div>
+                </div>
+                <!-- Form (right) -->
+                <div class="form-panel">
+                    <h2>Send Us a Message</h2>
+                    <p class="panel-note">
+                        Required fields are marked with an asterisk (<span aria-hidden="true">*</span>).
+                    </p>
+                    <form class="contact-form" action="#" method="post" novalidate>
+                        <div class="form-group">
+                            <label for="full-name" class="form-label">Full Name <span aria-hidden="true">*</span></label>
+                            <input type="text" id="full-name" name="full_name" class="form-control" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email-address" class="form-label">Email Address <span aria-hidden="true">*</span></label>
+                            <input type="email" id="email-address" name="email" class="form-control" autocomplete="email" required>
+                        </div>
+                        <fieldset class="form-fieldset">
+                            <legend class="form-legend">Message Purpose</legend>
+                            <div class="radio-option">
+                                <input type="radio" id="purpose-general" name="message_purpose" value="General Inquiry" class="radio-input" checked>
+                                <label for="purpose-general" class="radio-label">General Inquiry</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="purpose-reservation" name="message_purpose" value="Reservation Question" class="radio-input">
+                                <label for="purpose-reservation" class="radio-label">Reservation Question</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="purpose-website" name="message_purpose" value="Website Suggestion" class="radio-input">
+                                <label for="purpose-website" class="radio-label">Website Suggestion</label>
+                            </div>
+                        </fieldset>
+                        <div class="form-group">
+                            <label for="message-body" class="form-label">Message <span aria-hidden="true">*</span></label>
+                            <textarea id="message-body" name="message" rows="5" class="form-control form-textarea" required></textarea>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="newsletter-opt-in" name="newsletter" value="subscribed" class="checkbox-input">
+                            <label for="newsletter-opt-in" class="checkbox-label">Please subscribe me to the monthly newsletter</label>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="submit-btn">Get in Touch!</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Profiles -->
+        <section class="team-section" aria-labelledby="team-heading" role="region" aria-roledescription="Employee profiles">
+            <div class="team-header">
+                <span class="section-badge">Our Crew</span>
+                <h2 id="team-heading">Meet Our River Team</h2>
+                <p class="panel-note">
+                    Dedicated professionals supporting your bookings, river safety, and guest experience.
+                </p>
+            </div>
+            <div class="team-grid">
+                <figure class="employee-card">
+                    <img src="images/hero-rapids.jpg"
+                         alt="Lead River Guide navigating white water rapids in a rafting helmet and life vest"
+                         class="employee-img" loading="lazy">
+                    <figcaption class="employee-caption"><strong>Hannah Morales</strong><span>Lead River Guide</span></figcaption>
+                </figure>
+                <figure class="employee-card">
+                    <img src="images/happy-clients.jpg"
+                         alt="Trip Coordinator greeting smiling rafters after a guided river excursion"
+                         class="employee-img" loading="lazy">
+                    <figcaption class="employee-caption"><strong>David Kowalski</strong><span>Trip &amp; Reservations Coordinator</span></figcaption>
+                </figure>
+                <figure class="employee-card">
+                    <img src="images/rafting-hero.jpg"
+                         alt="Safety Director overseeing a rafting crew on fast‑moving river water"
+                         class="employee-img" loading="lazy">
+                    <figcaption class="employee-caption"><strong>Nadia Osei</strong><span>River Safety &amp; Operations Director</span></figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (shared) -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo-link"><img src="images/logo.png" alt="White Water Rafting" width="130" height="48"></a>
+                <p class="tagline">Life is either a daring adventure or nothing at all.</p>
+            </div>
+            <div class="footer-meta">
+                <p class="copyright">© 2026 White Water Rafting • Rogen Tonderai Bharani • WDD 130</p>
+                <p class="wireframe-note"><a href="https://byui-wdd.github.io/wdd130/rafting/about.html" target="_blank" rel="noopener">Course Project Reference</a></p>
+            </div>
+            <nav class="socialmedia" aria-label="Social media channels">
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook"><img src="images/facebook.svg" alt="Facebook icon" width="22" height="22"></a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><img src="images/instagram.svg" alt="Instagram icon" width="22" height="22"></a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow our YouTube Channel"><img src="images/youtube.svg" alt="YouTube icon" width="22" height="22"></a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
