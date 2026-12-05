@@ -1,36 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Document encoding & responsive mobile viewport -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | White Water Rafting</title>
-    <meta name="description" content="Learn more about White Water Rafting – our mission, guiding team, safety standards, and the unforgettable river experiences we provide.">
+    <!-- SEO & authorship metadata -->
+    <meta name="description" content="Learn about White Water Rafting, our guiding purpose, history and river stewardship, and the river adventures waiting for your group.">
     <meta name="author" content="Rogen Tonderai Bharani">
     <meta name="robots" content="index, follow">
-    <!-- Open Graph -->
+    <!-- Open Graph social preview metadata -->
     <meta property="og:title" content="About Us | White Water Rafting">
-    <meta property="og:description" content="Discover White Water Rafting’s story, crew, and commitment to safe, exhilarating river adventures.">
-    <meta property="og:image" content="images/rafting-hero.jpg">
+    <meta property="og:description" content="Discover White Water Rafting's guiding purpose, river stewardship, and crew-led river adventures.">
+    <meta property="og:image" content="images/rafting-hero.webp">
     <meta property="og:type" content="website">
-    <!-- Fonts -->
+    <!-- Typography: Newsreader for headings, Inter for UI & body text -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-    <!-- Stylesheet -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+    <!-- Shared site stylesheet -->
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 <body>
+    <!-- Keyboard accessibility bypass link to jump directly to main content -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Shared Header -->
+    <!-- Shared sticky site header -->
     <header class="site-header">
         <div class="header-inner">
             <a href="index.html" class="logo-link" aria-label="White Water Rafting Home">
-                <img src="images/logo.png" alt="White Water Rafting Company Logo" class="site-logo" width="160" height="60">
+                <img src="images/logo.webp" alt="White Water Rafting Company Logo" class="site-logo" width="160" height="80">
             </a>
+            <!-- Primary navigation; About Us is marked active for this page -->
             <nav class="main-nav" aria-label="Main Navigation">
                 <a href="index.html" class="nav-link">Home</a>
-                <a href="about.html" class="nav-link">About Us</a>
+                <a href="about.html" class="nav-link active" aria-current="page">About Us</a>
                 <a href="trips.html" class="nav-link">Trips</a>
                 <a href="contact.html" class="nav-link">Contact Us</a>
             </nav>
@@ -38,58 +42,126 @@
     </header>
 
     <main id="main-content" class="site-main">
-        <section class="about-section" aria-labelledby="about-heading">
-            <div class="about-header">
-                <h1 id="about-heading">About White Water Rafting</h1>
-                <p class="intro">
-                    White Water Rafting is a student‑run adventure company dedicated to providing safe, thrilling river‑rafting experiences across the Pacific Northwest. Our mission is to connect people with the power and beauty of wild rivers while fostering a culture of environmental stewardship and teamwork.
-                </p>
+        <!-- Region 1: About hero banner with overlaid mission article card -->
+        <section class="hero-banner" aria-labelledby="about-heading">
+            <img src="images/rafting-hero.webp" alt="White water rafting team navigating canyon rapids together" class="hero-bg-img" width="1408" height="768">
+            <div class="hero-scrim" aria-hidden="true"></div>
+            <div class="hero-overlay hero-overlay--wide">
+                <span class="hero-kicker">Our Story &amp; Purpose</span>
+                <h1 id="about-heading">White Water Rafting</h1>
+
+                <!-- Mission overlay card pairing company purpose copy with guest photography -->
+                <article class="hero-mission-card">
+                    <div class="hero-mission-copy">
+                        <h2>Our Guiding Mission</h2>
+                        <p>
+                            We connect families, travelers, and adventure groups with memorable whitewater corridors through organized planning, safety-first orientations, and respectful river stewardship.
+                        </p>
+                        <a href="trips.html" class="btn-primary">Explore Our Trips</a>
+                    </div>
+                    <img src="images/happy-clients.webp" alt="Smiling rafters celebrating together after a guided river excursion" class="hero-mission-img" width="800" height="800">
+                </article>
+            </div>
+        </section>
+
+        <!-- Region 2: 3-column History & Stewardship grid (text | center image | text on desktop) -->
+        <section class="history-section" aria-labelledby="history-heading">
+            <div class="section-header">
+                <span class="section-badge">Stewardship &amp; Craft</span>
+                <h2 id="history-heading">History &amp; River Stewardship</h2>
+                <p>Built around shared respect for wild river corridors and thoughtful preparation on shore.</p>
             </div>
 
-            <div class="about-content">
-                <h2>Our Story</h2>
-                <p>
-                    Founded in 2022 by a group of outdoor‑enthusiast engineering students at BYU‑Idaho, we started with a single 12‑person raft on the Snake River. Over the years we have expanded our fleet, added certified guides, and partnered with local conservation groups to protect the waterways we love.
-                </p>
+            <div class="history-grid">
+                <article class="history-text-card">
+                    <h3>How Our Outfitter Began</h3>
+                    <p>
+                        Built around a shared appreciation for navigable river canyons, our outfitter focuses on clear pre-trip preparation and steady, welcoming guidance for groups of varied skill levels.
+                    </p>
+                </article>
 
-                <h2>Our Team</h2>
-                <p>
-                    All guides hold <strong>white‑water rescue certifications</strong> and undergo quarterly safety drills. Meet a few of our core staff below.
-                </p>
+                <figure class="history-media">
+                    <img src="images/wild-rivers.webp" alt="Calm stretch of forested river canyon along a guided whitewater route" loading="lazy" width="800" height="534">
+                </figure>
 
-                <div class="team-grid">
-                    <figure class="employee-card">
-                        <img src="images/hero-rapids.jpg" alt="Lead River Guide" class="employee-img" loading="lazy">
-                        <figcaption class="employee-caption"><strong>Hannah Morales</strong><span>Lead River Guide</span></figcaption>
-                    </figure>
-                    <figure class="employee-card">
-                        <img src="images/happy-clients.jpg" alt="Trip Coordinator" class="employee-img" loading="lazy">
-                        <figcaption class="employee-caption"><strong>David Kowalski</strong><span>Trip &amp; Reservations Coordinator</span></figcaption>
-                    </figure>
-                    <figure class="employee-card">
-                        <img src="images/rafting-hero.jpg" alt="Safety Director" class="employee-img" loading="lazy">
-                        <figcaption class="employee-caption"><strong>Nadia Osei</strong><span>River Safety &amp; Operations Director</span></figcaption>
-                    </figure>
-                </div>
+                <article class="history-text-card history-text-card--river">
+                    <h3>Safety &amp; Care Standards</h3>
+                    <p>
+                        Every launch starts with structured gear sizing, paddle instruction, and transparent riverside communication so first-time rafters and returning explorers know what to expect on water.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Region 3: Five-figure Adventure Gallery -->
+        <section class="adventure-section" aria-labelledby="adventure-heading">
+            <div class="section-header">
+                <span class="section-badge">On the Water</span>
+                <h2 id="adventure-heading">Adventure Awaits You</h2>
+                <p>From splash-filled canyon runs to calm scenic floats, explore the moments that define a day on the river.</p>
+            </div>
+
+            <div class="adventure-gallery">
+                <figure class="adventure-figure">
+                    <img src="images/hero-rapids.webp" alt="Rafters paddling through fast-moving canyon rapids" loading="lazy" width="1000" height="597">
+                    <figcaption>Canyon Rapids</figcaption>
+                </figure>
+                <figure class="adventure-figure">
+                    <img src="images/wild-rivers.webp" alt="Wide sunlit canyon river suitable for scenic family floats" loading="lazy" width="800" height="534">
+                    <figcaption>Family Float</figcaption>
+                </figure>
+                <figure class="adventure-figure">
+                    <img src="images/happy-clients.webp" alt="Crew members smiling during a pre-launch river briefing" loading="lazy" width="800" height="800">
+                    <figcaption>Crew Briefing</figcaption>
+                </figure>
+                <figure class="adventure-figure">
+                    <img src="images/rafting-hero.webp" alt="Group resting along calm water between river sections" loading="lazy" width="1408" height="768">
+                    <figcaption>Shore Lunch</figcaption>
+                </figure>
+                <figure class="adventure-figure">
+                    <img src="images/hero-rapids.webp" alt="Team navigating whitewater waves in a deep river gorge" loading="lazy" width="1000" height="597">
+                    <figcaption>Gorge Run</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Region 4: Conversion callout directing visitors to Trips or Contact Us -->
+        <section class="conversion-banner" aria-label="Next steps">
+            <div>
+                <h2>Ready to Choose a River Route?</h2>
+                <p>Compare our half-day, full-day, and multi-day itineraries on Trips, or ask our crew a question.</p>
+            </div>
+            <div class="conversion-actions">
+                <a href="trips.html" class="btn-secondary">View Trips</a>
+                <a href="contact.html" class="btn-primary">Contact Us</a>
             </div>
         </section>
     </main>
 
-    <!-- Shared Footer -->
+    <!-- Shared dark footer -->
     <footer class="site-footer">
         <div class="footer-inner">
             <div class="footer-brand">
-                <a href="index.html" class="footer-logo-link"><img src="images/logo.png" alt="White Water Rafting" width="130" height="48"></a>
+                <a href="index.html" class="footer-logo-link">
+                    <img src="images/logo.webp" alt="White Water Rafting" width="130" height="65">
+                </a>
                 <p class="tagline">Life is either a daring adventure or nothing at all.</p>
             </div>
             <div class="footer-meta">
-                <p class="copyright">© 2026 White Water Rafting • Rogen Tonderai Bharani • WDD 130</p>
-                <p class="wireframe-note"><a href="https://byui-wdd.github.io/wdd130/rafting/about.html" target="_blank" rel="noopener">Course Project Reference</a></p>
+                <p class="copyright">&copy; 2026 White Water Rafting &bull; Rogen Tonderai Bharani &bull; WDD 130</p>
+                <p class="wireframe-note"><a href="contact.html">Questions? Contact Our River Team</a></p>
             </div>
+            <!-- 44x44px social icon targets -->
             <nav class="socialmedia" aria-label="Social media channels">
-                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook"><img src="images/facebook.svg" alt="Facebook icon" width="22" height="22"></a>
-                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><img src="images/instagram.svg" alt="Instagram icon" width="22" height="22"></a>
-                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow our YouTube Channel"><img src="images/youtube.svg" alt="YouTube icon" width="22" height="22"></a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+                    <img src="images/facebook.svg" alt="Facebook icon" width="22" height="22">
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+                    <img src="images/instagram.svg" alt="Instagram icon" width="22" height="22">
+                </a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow our YouTube Channel">
+                    <img src="images/youtube.svg" alt="YouTube icon" width="22" height="22">
+                </a>
             </nav>
         </div>
     </footer>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document encoding & responsive mobile viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | White Water Rafting</title>
+    <!-- SEO & authorship metadata -->
+    <meta name="description" content="Explore guided whitewater rafting trips, safety-first river adventures, group expeditions, and trip planning with White Water Rafting.">
+    <meta name="author" content="Rogen Tonderai Bharani">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph social preview metadata -->
+    <meta property="og:title" content="Home | White Water Rafting">
+    <meta property="og:description" content="Safety-conscious whitewater rafting expeditions tailored for families, first-timers, and seasoned adventurers.">
+    <meta property="og:image" content="images/rafting-hero.webp">
+    <meta property="og:type" content="website">
+    <!-- Typography: Newsreader for headings, Inter for UI & body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+    <!-- Shared site stylesheet -->
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+    <!-- Keyboard accessibility bypass link to jump directly to main content -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Shared sticky site header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-link" aria-label="White Water Rafting Home">
+                <img src="images/logo.webp" alt="White Water Rafting Company Logo" class="site-logo" width="160" height="80">
+            </a>
+            <!-- Primary navigation; Home is marked active for this page -->
+            <nav class="main-nav" aria-label="Main Navigation">
+                <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="trips.html" class="nav-link">Trips</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+        <!-- Region 1: Full-width hero with dark scrim layer for text legibility -->
+        <section class="hero-banner" aria-labelledby="hero-heading">
+            <img src="images/rafting-hero.webp" alt="Rafting crew paddling through churning canyon whitewater rapids" class="hero-bg-img" width="1408" height="768">
+            <div class="hero-scrim" aria-hidden="true"></div>
+            <div class="hero-overlay">
+                <span class="hero-kicker">Guided River Expeditions</span>
+                <h1 id="hero-heading">Navigate Wild Rivers With Trusted Guides</h1>
+                <p class="hero-lead">
+                    Safety-conscious whitewater expeditions tailored for families, first-timers, travel groups, and experienced river explorers.
+                </p>
+                <!-- Primary conversion link to Trips -->
+                <a href="trips.html" class="btn-primary">Book a Trip</a>
+            </div>
+        </section>
+
+        <!-- Region 2: Company introduction & secondary conversion card -->
+        <section class="intro-band" aria-labelledby="intro-heading">
+            <div class="intro-copy">
+                <span class="section-badge">Our Purpose</span>
+                <h2 id="intro-heading">Built for Unforgettable River Days</h2>
+                <p>
+                    White Water Rafting pairs attentive trip planning with scenic river corridors so every guest feels prepared before stepping into the boat. Whether you are planning a gentle family float or an energetic Class III run, our focus is a clear, supportive experience from check-in through takeout.
+                </p>
+            </div>
+            <aside class="intro-cta-card" aria-label="Trip planning action">
+                <h3>Compare River Routes</h3>
+                <p>Review trip difficulty, durations, and sample group itineraries before reaching out to our team.</p>
+                <a href="trips.html" class="btn-secondary">Explore River Trips</a>
+            </aside>
+        </section>
+
+        <!-- Region 3: Asymmetrical Experience & Value Grid (7:5 top row, 5:7 bottom row on desktop) -->
+        <section aria-labelledby="experience-heading">
+            <div class="section-header">
+                <span class="section-badge">Why Raft With Us</span>
+                <h2 id="experience-heading">Experience &amp; Value Overview</h2>
+                <p>Structured river logistics designed for comfort, clarity, and memorable outdoor adventure.</p>
+            </div>
+
+            <!-- Top asymmetrical row: featured image card + two stacked value cards -->
+            <div class="experience-grid">
+                <article class="experience-featured">
+                    <img src="images/hero-rapids.webp" alt="Rafters paddling together across lively Class II and III river rapids" loading="lazy" width="1000" height="597">
+                    <div class="card-body">
+                        <h3>Curated Rafting Experiences</h3>
+                        <p>
+                            Half-day scenic floats and full-day rapid runs matched to your group's pace, comfort level, and adventure goals.
+                        </p>
+                    </div>
+                </article>
+
+                <div class="experience-stack">
+                    <article class="info-card">
+                        <h3>Safety-Conscious Planning</h3>
+                        <p>
+                            Structured pre-launch orientations, fitted life jackets and helmets, and clear riverside coordination help every participant know what comes next.
+                        </p>
+                    </article>
+                    <article class="info-card info-card--river">
+                        <h3>Professional Service &amp; Purpose</h3>
+                        <p>
+                            Dependable scheduling and welcoming support for families, school outings, travel groups, and corporate retreats from check-in to shore return.
+                        </p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Bottom asymmetrical row: high-contrast dark value card + scenic showcase image -->
+            <div class="experience-bottom">
+                <article class="dark-card">
+                    <div>
+                        <h3>Adventure Value for Groups</h3>
+                        <p>
+                            Transparent itinerary options and direct team support make comparing river routes straightforward for every group size.
+                        </p>
+                    </div>
+                    <a href="trips.html" class="btn-primary">Compare Trips</a>
+                </article>
+
+                <figure class="media-showcase-card">
+                    <img src="images/wild-rivers.webp" alt="Wide mountain river bend flanked by forested canyon walls along a rafting route" loading="lazy" width="800" height="534">
+                </figure>
+            </div>
+        </section>
+
+        <!-- Region 4: Accessible newsletter subscription form -->
+        <section class="newsletter-card" aria-labelledby="newsletter-heading">
+            <div class="newsletter-copy">
+                <span class="section-badge">River Dispatch</span>
+                <h2 id="newsletter-heading">Join Our River Dispatch</h2>
+                <p>
+                    Receive seasonal river updates, trip schedule openings, and helpful packing checklists directly in your inbox.
+                </p>
+            </div>
+
+            <!-- Static frontend form with explicit label associations and native HTML5 validation -->
+            <form class="newsletter-form" action="#" method="get">
+                <div class="form-group">
+                    <label for="newsletter-name" class="form-label">Full Name <span aria-hidden="true">*</span></label>
+                    <input type="text" id="newsletter-name" name="full_name" class="form-control" autocomplete="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="newsletter-email" class="form-label">Email Address <span aria-hidden="true">*</span></label>
+                    <input type="email" id="newsletter-email" name="email" class="form-control" autocomplete="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="submit-btn">Join the Adventure Newsletter</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Shared dark footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo-link">
+                    <img src="images/logo.webp" alt="White Water Rafting" width="130" height="65">
+                </a>
+                <p class="tagline">Life is either a daring adventure or nothing at all.</p>
+            </div>
+            <div class="footer-meta">
+                <p class="copyright">&copy; 2026 White Water Rafting &bull; Rogen Tonderai Bharani &bull; WDD 130</p>
+                <p class="wireframe-note"><a href="contact.html">Questions? Contact Our River Team</a></p>
+            </div>
+            <!-- 44x44px social icon targets -->
+            <nav class="socialmedia" aria-label="Social media channels">
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+                    <img src="images/facebook.svg" alt="Facebook icon" width="22" height="22">
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+                    <img src="images/instagram.svg" alt="Instagram icon" width="22" height="22">
+                </a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow our YouTube Channel">
+                    <img src="images/youtube.svg" alt="YouTube icon" width="22" height="22">
+                </a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document encoding & responsive mobile viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trips | White Water Rafting</title>
+    <!-- SEO & authorship metadata -->
+    <meta name="description" content="Compare guided whitewater rafting trips, river difficulty levels, trip durations, group options, and rates with White Water Rafting.">
+    <meta name="author" content="Rogen Tonderai Bharani">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph social preview metadata -->
+    <meta property="og:title" content="Trips | White Water Rafting">
+    <meta property="og:description" content="Explore half-day floats, full-day canyon rapids, and multi-day wilderness rafting itineraries.">
+    <meta property="og:image" content="images/hero-rapids.webp">
+    <meta property="og:type" content="website">
+    <!-- Typography: Newsreader for headings, Inter for UI & body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+    <!-- Shared site stylesheet -->
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+    <!-- Keyboard accessibility bypass link to jump directly to main content -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Shared sticky site header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-link" aria-label="White Water Rafting Home">
+                <img src="images/logo.webp" alt="White Water Rafting Company Logo" class="site-logo" width="160" height="80">
+            </a>
+            <!-- Primary navigation; Trips is marked active for this page -->
+            <nav class="main-nav" aria-label="Main Navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="trips.html" class="nav-link active" aria-current="page">Trips</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+        <!-- Region 1: Compact hero banner with primary CTA directing to Contact Us -->
+        <section class="hero-banner hero-banner--compact" aria-labelledby="trips-heading">
+            <img src="images/hero-rapids.webp" alt="Rafting team charging through sunlit canyon rapids" class="hero-bg-img" width="1000" height="597">
+            <div class="hero-scrim" aria-hidden="true"></div>
+            <div class="hero-overlay">
+                <span class="hero-kicker">2026 River Season</span>
+                <h1 id="trips-heading">Guided Whitewater Trips</h1>
+                <p class="hero-lead">
+                    Compare half-day scenic floats, full-day rapids, and multi-day canyon itineraries before booking directly with our outfitter team.
+                </p>
+                <a href="contact.html" class="btn-primary">Contact Us to Book</a>
+            </div>
+        </section>
+
+        <!-- Region 2: Three featured river trip descriptions with imagery -->
+        <section class="trips-section" aria-labelledby="expeditions-heading">
+            <div class="section-header">
+                <span class="section-badge">Choose Your Adventure</span>
+                <h2 id="expeditions-heading">Featured River Expeditions</h2>
+                <p>Three curated itineraries designed around distinct rapid classes, trip lengths, and group experiences.</p>
+            </div>
+
+            <!-- Signature full-width featured expedition card -->
+            <article class="trip-featured-card">
+                <img src="images/rafting-hero.webp" alt="Rafters steering through whitewater waves in a steep canyon gorge" loading="lazy" width="1408" height="768">
+                <div class="card-body">
+                    <span class="section-badge">Class III–IV &bull; Full Day</span>
+                    <h3>Canyon Rapids Expedition</h3>
+                    <p>
+                        Our flagship full-day gorge adventure navigates continuous rapids, boulder gardens, and calm lunch eddies. Includes pre-launch paddle orientation, helmet and PFD sizing, riverside lunch stop, and shuttle logistics.
+                    </p>
+                    <p class="trip-meta">Minimum Age: 12+ &bull; Group Size: 4–12 guests &bull; Sample Rate: $145 / guest</p>
+                    <div class="form-actions">
+                        <a href="contact.html" class="btn-secondary">Inquire About This Trip</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Secondary 2-column grid for half-day and multi-day offerings -->
+            <div class="trips-grid">
+                <article class="trip-card">
+                    <img src="images/wild-rivers.webp" alt="Calm forested mountain river channel ideal for family rafting" loading="lazy" width="800" height="534">
+                    <div class="card-body">
+                        <span class="section-badge">Class I–II &bull; Half Day</span>
+                        <h3>Scenic Valley Family Float</h3>
+                        <p>
+                            Gentle currents, playful splash waves, and wide canyon vistas ideal for families with younger paddlers and first-time river guests.
+                        </p>
+                        <p class="trip-meta">Minimum Age: 6+ &bull; 3 hours &bull; Sample Rate: $85 / guest</p>
+                    </div>
+                </article>
+
+                <article class="trip-card">
+                    <img src="images/happy-clients.webp" alt="Smiling multi-day rafting crew relaxing beside the river" loading="lazy" width="800" height="800">
+                    <div class="card-body">
+                        <span class="section-badge">Class II–III &bull; 2 Days</span>
+                        <h3>Two-Day Wilderness Run</h3>
+                        <p>
+                            Extended two-day river corridor combining moderate whitewater runs, scenic shore camps, and coordinated group dry-bag gear support.
+                        </p>
+                        <p class="trip-meta">Minimum Age: 10+ &bull; Overnight &bull; Sample Rate: $295 / guest</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Region 3: Semantic trip comparison table (data-label enables stacked cards on mobile) -->
+        <section class="trips-table-section" aria-labelledby="table-heading">
+            <div class="section-header">
+                <span class="section-badge">Quick Comparison</span>
+                <h2 id="table-heading">Available Trips Summary Table</h2>
+                <p>Side-by-side overview of rapid difficulty, trip duration, group recommendations, and sample pricing.</p>
+            </div>
+
+            <table class="trips-table">
+                <caption>2026 Guided Rafting Trips (sample seasonal schedules and pricing)</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Trip Name</th>
+                        <th scope="col">Difficulty</th>
+                        <th scope="col">Duration</th>
+                        <th scope="col">Group / Age Note</th>
+                        <th scope="col">Sample Rate</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Canyon Rapids Expedition</th>
+                        <td data-label="Difficulty">Class III–IV</td>
+                        <td data-label="Duration">Full Day (6 hrs)</td>
+                        <td data-label="Group / Age Note">Ages 12+, 4–12 guests</td>
+                        <td data-label="Sample Rate">$145 / guest</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Scenic Valley Family Float</th>
+                        <td data-label="Difficulty">Class I–II</td>
+                        <td data-label="Duration">Half Day (3 hrs)</td>
+                        <td data-label="Group / Age Note">Ages 6+, 2–14 guests</td>
+                        <td data-label="Sample Rate">$85 / guest</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Two-Day Wilderness Run</th>
+                        <td data-label="Difficulty">Class II–III</td>
+                        <td data-label="Duration">2 Days / 1 Night</td>
+                        <td data-label="Group / Age Note">Ages 10+, 6–12 guests</td>
+                        <td data-label="Sample Rate">$295 / guest</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Custom Group Charter</th>
+                        <td data-label="Difficulty">Class I–IV</td>
+                        <td data-label="Duration">Custom Schedule</td>
+                        <td data-label="Group / Age Note">Corporate &amp; School Groups</td>
+                        <td data-label="Sample Rate">Quote via Contact</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Region 4: Closing conversion CTA directing visitors to Contact Us -->
+        <section class="conversion-banner" aria-label="Trip reservation call to action">
+            <div>
+                <h2>Ready to Reserve or Request Group Dates?</h2>
+                <p>Reach our reservations desk with trip questions, family group sizes, or custom launch dates.</p>
+            </div>
+            <div class="conversion-actions">
+                <a href="contact.html" class="btn-primary">Contact Us to Reserve</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shared dark footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo-link">
+                    <img src="images/logo.webp" alt="White Water Rafting" width="130" height="65">
+                </a>
+                <p class="tagline">Life is either a daring adventure or nothing at all.</p>
+            </div>
+            <div class="footer-meta">
+                <p class="copyright">&copy; 2026 White Water Rafting &bull; Rogen Tonderai Bharani &bull; WDD 130</p>
+                <p class="wireframe-note"><a href="contact.html">Questions? Contact Our River Team</a></p>
+            </div>
+            <!-- 44x44px social icon targets -->
+            <nav class="socialmedia" aria-label="Social media channels">
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+                    <img src="images/facebook.svg" alt="Facebook icon" width="22" height="22">
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+                    <img src="images/instagram.svg" alt="Instagram icon" width="22" height="22">
+                </a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow our YouTube Channel">
+                    <img src="images/youtube.svg" alt="YouTube icon" width="22" height="22">
+                </a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

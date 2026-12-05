@@ -1,33 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Document encoding & responsive mobile viewport -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | White Water Rafting</title>
+    <!-- SEO & authorship metadata -->
     <meta name="description" content="Contact White Water Rafting for river trip reservations, general inquiries, website feedback, company contact details, location map, and guide team profiles.">
     <meta name="author" content="Rogen Tonderai Bharani">
     <meta name="robots" content="index, follow">
-    <!-- Open Graph -->
+    <!-- Open Graph social preview metadata -->
     <meta property="og:title" content="Contact Us | White Water Rafting">
     <meta property="og:description" content="Get in touch with White Water Rafting for bookings, river expedition questions, and team support.">
-    <meta property="og:image" content="images/rafting-hero.jpg">
+    <meta property="og:image" content="images/rafting-hero.webp">
     <meta property="og:type" content="website">
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
     <!-- Stylesheet -->
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 <body>
+    <!-- Keyboard accessibility bypass link to jump directly to main content -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- Header (shared) -->
     <header class="site-header">
         <div class="header-inner">
             <a href="index.html" class="logo-link" aria-label="White Water Rafting Home">
-                <img src="images/logo.png" alt="White Water Rafting Company Logo" class="site-logo" width="160" height="60">
+                <img src="images/logo.webp" alt="White Water Rafting Company Logo" class="site-logo" width="160" height="80">
             </a>
+            <!-- Primary navigation; Contact Us is marked active for this page -->
             <nav class="main-nav" aria-label="Main Navigation">
                 <a href="index.html" class="nav-link">Home</a>
                 <a href="about.html" class="nav-link">About Us</a>
@@ -96,15 +100,19 @@
                     <p class="panel-note">
                         Required fields are marked with an asterisk (<span aria-hidden="true">*</span>).
                     </p>
-                    <form class="contact-form" action="#" method="post" novalidate>
+                    <!-- Static frontend form using associated labels, shared radio name, and HTML5 validation -->
+                    <form class="contact-form" action="#" method="get">
+                        <!-- Full Name (required) -->
                         <div class="form-group">
                             <label for="full-name" class="form-label">Full Name <span aria-hidden="true">*</span></label>
                             <input type="text" id="full-name" name="full_name" class="form-control" autocomplete="name" required>
                         </div>
+                        <!-- Email Address (required) -->
                         <div class="form-group">
                             <label for="email-address" class="form-label">Email Address <span aria-hidden="true">*</span></label>
                             <input type="email" id="email-address" name="email" class="form-control" autocomplete="email" required>
                         </div>
+                        <!-- Message Purpose grouped with fieldset/legend and shared name="message_purpose" -->
                         <fieldset class="form-fieldset">
                             <legend class="form-legend">Message Purpose</legend>
                             <div class="radio-option">
@@ -120,14 +128,17 @@
                                 <label for="purpose-website" class="radio-label">Website Suggestion</label>
                             </div>
                         </fieldset>
+                        <!-- Message Body (required) -->
                         <div class="form-group">
                             <label for="message-body" class="form-label">Message <span aria-hidden="true">*</span></label>
                             <textarea id="message-body" name="message" rows="5" class="form-control form-textarea" required></textarea>
                         </div>
+                        <!-- Optional Newsletter Subscription -->
                         <div class="checkbox-option">
                             <input type="checkbox" id="newsletter-opt-in" name="newsletter" value="subscribed" class="checkbox-input">
                             <label for="newsletter-opt-in" class="checkbox-label">Please subscribe me to the monthly newsletter</label>
                         </div>
+                        <!-- Form Submit Action -->
                         <div class="form-actions">
                             <button type="submit" class="submit-btn">Get in Touch!</button>
                         </div>
@@ -147,21 +158,21 @@
             </div>
             <div class="team-grid">
                 <figure class="employee-card">
-                    <img src="images/hero-rapids.jpg"
+                    <img src="images/hero-rapids.webp"
                          alt="Lead River Guide navigating white water rapids in a rafting helmet and life vest"
-                         class="employee-img" loading="lazy">
+                         class="employee-img" loading="lazy" width="1000" height="597">
                     <figcaption class="employee-caption"><strong>Hannah Morales</strong><span>Lead River Guide</span></figcaption>
                 </figure>
                 <figure class="employee-card">
-                    <img src="images/happy-clients.jpg"
+                    <img src="images/happy-clients.webp"
                          alt="Trip Coordinator greeting smiling rafters after a guided river excursion"
-                         class="employee-img" loading="lazy">
+                         class="employee-img" loading="lazy" width="800" height="800">
                     <figcaption class="employee-caption"><strong>David Kowalski</strong><span>Trip &amp; Reservations Coordinator</span></figcaption>
                 </figure>
                 <figure class="employee-card">
-                    <img src="images/rafting-hero.jpg"
+                    <img src="images/rafting-hero.webp"
                          alt="Safety Director overseeing a rafting crew on fast‑moving river water"
-                         class="employee-img" loading="lazy">
+                         class="employee-img" loading="lazy" width="1408" height="768">
                     <figcaption class="employee-caption"><strong>Nadia Osei</strong><span>River Safety &amp; Operations Director</span></figcaption>
                 </figure>
             </div>
@@ -172,13 +183,14 @@
     <footer class="site-footer">
         <div class="footer-inner">
             <div class="footer-brand">
-                <a href="index.html" class="footer-logo-link"><img src="images/logo.png" alt="White Water Rafting" width="130" height="48"></a>
+                <a href="index.html" class="footer-logo-link"><img src="images/logo.webp" alt="White Water Rafting" width="130" height="65"></a>
                 <p class="tagline">Life is either a daring adventure or nothing at all.</p>
             </div>
             <div class="footer-meta">
-                <p class="copyright">© 2026 White Water Rafting • Rogen Tonderai Bharani • WDD 130</p>
-                <p class="wireframe-note"><a href="https://byui-wdd.github.io/wdd130/rafting/about.html" target="_blank" rel="noopener">Course Project Reference</a></p>
+                <p class="copyright">&copy; 2026 White Water Rafting &bull; Rogen Tonderai Bharani &bull; WDD 130</p>
+                <p class="wireframe-note"><a href="trips.html">Explore Guided River Trips</a></p>
             </div>
+            <!-- 44x44px social icon targets -->
             <nav class="socialmedia" aria-label="Social media channels">
                 <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook"><img src="images/facebook.svg" alt="Facebook icon" width="22" height="22"></a>
                 <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><img src="images/instagram.svg" alt="Instagram icon" width="22" height="22"></a>
